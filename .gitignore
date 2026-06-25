@@ -1,0 +1,28 @@
+# Dependency directories
+node_modules/
+
+# Production build output
+dist/
+
+# Temporary compiler intermediate files
+out.js
+out.css
+out.min.js
+out.min.css
+tailwind.css
+tailwind.min.css
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
